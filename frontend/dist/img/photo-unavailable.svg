@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Photos not yet available">
+  <rect width="1200" height="800" fill="#EEF1F4"/>
+  <g fill="none" stroke="#B9C4D2" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M520 300h160a18 18 0 0 1 18 18v124a18 18 0 0 1-18 18H520a18 18 0 0 1-18-18V318a18 18 0 0 1 18-18Z"/>
+    <path d="m520 420 46-48 38 40 32-30 62 66"/>
+    <circle cx="576" cy="352" r="18"/>
+  </g>
+  <text x="600" y="520" text-anchor="middle" font-family="Inter, Manrope, system-ui, sans-serif" font-size="34" fill="#5B6B7C">Photos not yet available</text>
+  <text x="600" y="562" text-anchor="middle" font-family="Inter, Manrope, system-ui, sans-serif" font-size="22" fill="#8A97A6">RentIndore never substitutes unrelated images</text>
+</svg>
